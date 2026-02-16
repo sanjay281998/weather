@@ -15,5 +15,14 @@
     "vite": "^7.0.6"
   },
   "keywords": [],
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanjay281998/weather.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sanjay281998/weather/issues"
+  },
+  "homepage": "https://github.com/sanjay281998/weather#readme",
   "description": ""
 }
